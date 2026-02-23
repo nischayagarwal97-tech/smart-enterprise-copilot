@@ -1,0 +1,59 @@
+# =========================
+# Core LLM + LangChain
+# =========================
+openai>=1.40.0,<2.0.0
+langchain>=0.3.0,<0.4.0
+langchain-openai>=0.2.0,<0.4.0
+langchain-community>=0.3.27,<0.4.0
+langchain-experimental>=0.3.0,<0.4.0
+langchain-text-splitters>=0.3.5,<0.4.0
+langchain-core>=0.3.30,<0.4.0
+langgraph>=0.2.0,<0.3.0
+tiktoken>=0.7.0
+ragas>=0.1.0,<1.0.0
+langsmith>=0.0.202,<0.4.0
+langfuse>=2.0.0
+datasets>=2.13.0
+evaluate>=0.4.0
+
+# =========================
+# Backend
+# =========================
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.1
+pydantic>=2.6.1
+python-dotenv>=1.0.1
+
+# =========================
+# Vector Store
+# =========================
+faiss-cpu>=1.8.0
+
+# =========================
+# Database
+# =========================
+sqlalchemy>=2.0.27
+sqlparse==0.5.3
+
+# =========================
+# Document Processing
+# =========================
+pypdf>=6.6.2
+
+# =========================
+# Frontend
+# =========================
+streamlit>=1.37.0
+requests>=2.32.4
+
+# =========================
+# Utilities
+# =========================
+numpy>=1.26.4
+
+# =========================
+# Logging & Monitoring
+# =========================
+python-json-logger>=2.0.7  # JSON formatting for logs
+colorlog>=6.8.0  # Colored console logging
+
