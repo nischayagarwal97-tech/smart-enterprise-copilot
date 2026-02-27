@@ -847,10 +847,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For questions, issues, or suggestions:
 
-- **Email**: your.email@company.com
-- **GitHub Issues**: [Create an issue](https://github.com/yourusername/smart-enterprise-copilot/issues)
-- **Documentation**: [Wiki](https://github.com/yourusername/smart-enterprise-copilot/wiki)
-
+- **Email**: nischay.agarwal97@gmail.com
 ---
 
 ## 🗺️ Roadmap
@@ -882,4 +879,5 @@ For questions, issues, or suggestions:
 [![Star on GitHub](https://img.shields.io/github/stars/yourusername/smart-enterprise-copilot?style=social)](https://github.com/yourusername/smart-enterprise-copilot)
 
 </div>
+
 
